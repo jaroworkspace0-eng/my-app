@@ -1,22 +1,18 @@
-import { useContext } from 'react';
-import { CartContext } from '../context/CartContext';
-import '../styles/ProductCard.css';
+import { useContext } from 'react'
+import { CartContext } from '../context/CartContext'
+import '../styles/ProductCard.css'
 
 export function ProductCard({ product }) {
-  const { addToCart } = useContext(CartContext);
+  const { addToCart } = useContext(CartContext)
 
   const handleAddToCart = () => {
-    addToCart(product);
-  };
+    addToCart(product)
+  }
 
   return (
     <div className="product-card">
       <div className="product-image-container">
-        <img
-          src={product.image}
-          alt={product.title}
-          className="product-image"
-        />
+        <img src={product.image} alt={product.title} className="product-image" />
       </div>
       <div className="product-content">
         <h3 className="product-title">{product.title}</h3>
@@ -33,5 +29,5 @@ export function ProductCard({ product }) {
         </div>
       </div>
     </div>
-  );
+  )
 }
